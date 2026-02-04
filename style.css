@@ -1,0 +1,53 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  padding-top: 70px;
+}
+
+/* HERO */
+.hero {
+  height: 100vh;
+  background: url('https://via.placeholder.com/1920x1080') center/cover;
+  position: relative;
+}
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+}
+.hero-content {
+  position: relative;
+  top: 40%;
+}
+
+/* STATS */
+.stats {
+  background: #111;
+  color: white;
+  padding: 60px 0;
+}
+.stats h2 {
+  color: #dc3545;
+  font-weight: bold;
+}
+
+/* TIMELINE */
+.timeline {
+  list-style: none;
+  border-left: 4px solid #dc3545;
+  padding-left: 30px;
+}
+.timeline li {
+  margin-bottom: 30px;
+}
+.timeline span {
+  font-weight: bold;
+  color: #dc3545;
+}
+
+/* FOOTER */
+.footer {
+  background: #000;
+  color: #aaa;
+  text-align: center;
+  padding: 15px;
+}
